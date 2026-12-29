@@ -1,0 +1,17 @@
+{
+  "name": "com.awavr.animation-clip-organizer",
+  "displayName": "AwA - Animation Clip Organizer",
+  "version": "1.0.0",
+  "description": "Adds cleaner UI for selecting animation clips in the Animation Clip Editor window",
+  "gitDependencies": {},
+  "author": {
+    "name": "AwA",
+    "email": "N/A",
+    "url": "https://github.com/awa-vr/vrc-tools"
+  },
+  "legacyPackages": [],
+  "legacyFolders": {},
+  "legacyFiles": {},
+  "type": "tool",
+  "unity": "2022.3"
+}
